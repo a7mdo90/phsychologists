@@ -1,0 +1,10 @@
+# Minimal requirements for working email sender
+# No complex automation dependencies needed
+
+# Basic Python modules (built-in, no installation needed):
+# - webbrowser
+# - time
+# - re (for email cleaning)
+
+# No external packages required!
+# The working solution uses only Python standard library
